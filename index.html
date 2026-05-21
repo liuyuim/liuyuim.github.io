@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Yu Liu</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <h1 id="name"></h1>
+      <div class="contacts" id="contacts"></div>
+      <p class="intro" id="intro"></p>
+    </header>
+
+    <!-- Dynamic Sections -->
+    <div id="sections"></div>
+
+    <!-- Footer -->
+    <footer id="footer"></footer>
+
+  </div>
+
+  <script>
+    fetch('./content.json')   // 读取 content.json 文件
+      .then(res => res.json()) // 把文件内容转换成 JS 对象
+      .then(data => { //拿到 JSON 数据后，开始处理页面内容
+
+        // Header
+        document.getElementById('name').innerText = data.name;
+
+        document.getElementById('intro').innerText = data.intro;
+
+
+        // Contacts
+        const contactsEl = document.getElementById('contacts'); //找到 contacts 容器
+
+        let contactsHTML = ''; //准备拼接 HTML 字符串
+
+        data.contacts.forEach(contact => { // 遍历每个 contact 对象
+
+          contactsHTML += `
+            <a
+              href="${contact.url}"
+              target="_blank"
+              class="contact-icon"
+              title="${contact.name}"
+            >
+              <i class="${contact.icon}"> &nbsp; ${contact.name}</i>
+            </a>
+          `;
+        });
+
+        contactsEl.innerHTML = contactsHTML; //往里面塞 HTML
+
+        // Sections
+        const sectionsContainer = document.getElementById('sections'); //所有 section 都塞到这里
+        data.sections.forEach(section => { // 遍历每个 section 对象
+
+          const sectionEl = document.createElement('section'); //JS 自动创建一个 <section>
+
+          let linksHTML = '';
+
+          section.links.forEach(link => {
+            linksHTML += `
+              <a href="${link.url}" target="_blank">
+                ${link.name}
+              </a>
+            `;
+          });
+          // 往里面塞 HTML
+          sectionEl.innerHTML = ` 
+            <h2>${section.title}</h2>
+
+            <p>${section.description}</p>
+
+            <div class="links">
+              ${linksHTML}
+            </div>
+          `;
+
+          sectionsContainer.appendChild(sectionEl);
+        });
+
+        // Footer
+        document.getElementById('footer').innerText =
+          data.footer;
+      })
+      .catch(err => {
+        console.error(err);
+      });
+  </script>
+
+</body>
+
+</html>

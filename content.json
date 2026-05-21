@@ -1,0 +1,76 @@
+{
+  "name": "Yu Liu",
+  "contacts": [
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/",
+      "icon": "fa-brands fa-instagram"
+    },
+    {
+      "name": "Whatsapp",
+      "url": "https://wa.me/1234567890",
+      "icon": "fa-brands fa-whatsapp"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:example@example.com",
+      "icon": "fa-regular fa-envelope"
+    }
+  ],
+  "intro": "Hello, I'm Liu Yu, welcome to my homepage! I am an IT operations engineer, and I am also keen on the research of geography and remote sensing image processing, as well as a photography enthusiast.",
+  "sections": [
+    {
+      "title": "IT",
+      "description": "IT operation engineer, RHCSA, Alibaba Cloud Professional certification(ACP), Linux, Linux systems, networking, front-end development and deployment.",
+      "links": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/liuyuim"
+        },
+        {
+          "name": "Blog",
+          "url": "https://liuyuim.lofter.com"
+        }
+      ]
+    },
+    {
+      "title": "Research",
+      "description": "Southwest Forestry University, System Science, Master. Research on Universal Fusion method of Panchromatic multispectral image based on Deep learning (Pansharpening). ",
+      "links": [
+        {
+          "name": "Orcid: 0000-0002-0785-2666",
+          "url": "https://orcid.org/0000-0002-0785-2666"
+        },
+        {
+          "name": "Researchgate",
+          "url": "https://www.researchgate.net/profile/Yu-Liu-529"
+        }
+      ]
+    },
+    {
+      "title": "Photography",
+      "description": "Freelance photographer focused on travel and documentary moments.",
+      "links": [
+        {
+          "name": "500px",
+          "url": "https://500px.com.cn/liuyuim"
+        },
+        {
+          "name": "lofter",
+          "url": "https://liuyuim.lofter.com"
+        }
+      ]
+    },
+    {
+      "title": "Swimming",
+      "description": "Long-distance swimming and endurance training.",
+      "links": [
+        {
+          "name": "Training Notes",
+          "url": "#"
+        }
+      ]
+    }
+  ],
+  "footer": "© 2026 Yu Liu · Built with HTML/CSS."
+}
