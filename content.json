@@ -3,17 +3,17 @@
   "contacts": [
     {
       "name": "Instagram",
-      "url": "https://instagram.com/",
+      "url": "https://www.instagram.com/liuyuim/",
       "icon": "fa-brands fa-instagram"
     },
     {
-      "name": "Whatsapp",
-      "url": "https://wa.me/1234567890",
-      "icon": "fa-brands fa-whatsapp"
+      "name": "Wechat: liuyuim",
+      "url": "https://weixin.qq.com/",
+      "icon": "fa-brands fa-weixin"
     },
     {
-      "name": "Email",
-      "url": "mailto:example@example.com",
+      "name": "liuyuim@hotmail.com",
+      "url": "mailto:liuyuim@hotmail.com",
       "icon": "fa-regular fa-envelope"
     }
   ],
@@ -24,11 +24,11 @@
       "description": "IT operation engineer, RHCSA, Alibaba Cloud Professional certification(ACP), Linux, Linux systems, networking, front-end development and deployment.",
       "links": [
         {
-          "name": "GitHub",
+          "name": "GitHub: https://github.com/liuyuim ",
           "url": "https://github.com/liuyuim"
         },
         {
-          "name": "Blog",
+          "name": "Blog: https://liuyuim.lofter.com",
           "url": "https://liuyuim.lofter.com"
         }
       ]
@@ -42,7 +42,7 @@
           "url": "https://orcid.org/0000-0002-0785-2666"
         },
         {
-          "name": "Researchgate",
+          "name": "Researchgate: https://www.researchgate.net/profile/Yu-Liu-529",
           "url": "https://www.researchgate.net/profile/Yu-Liu-529"
         }
       ]
@@ -52,11 +52,15 @@
       "description": "Freelance photographer focused on travel and documentary moments.",
       "links": [
         {
-          "name": "500px",
+          "name": "Instagram: https://www.instagram.com/liuyuim/",
+          "url": "https://www.instagram.com/liuyuim/"
+        },
+        {
+          "name": "500px: https://500px.com.cn/liuyuim",
           "url": "https://500px.com.cn/liuyuim"
         },
         {
-          "name": "lofter",
+          "name": "lofter: https://liuyuim.lofter.com",
           "url": "https://liuyuim.lofter.com"
         }
       ]
